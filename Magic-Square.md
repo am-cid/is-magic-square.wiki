@@ -1,6 +1,15 @@
 # Magic_Square
 This class allows you to read and process magic squares from a text file, check if they are valid magic squares, and print them with color-coded elements.
 
+## Process
+1. take `Path` input and validate if file exists
+2. read file and put all lines into `list[list[int]]` where `list[int]` is each line and `int` is each value in a line
+3. compute sums of each row, column and diagonal
+    - put into `dict[str:int]` where `str` is the identifier of where the sum belongs to (`row_1, diagonal_2, column_3`) and `int` is the corresponding sum
+4. based on computed sums, check if magic square input is a valid magic square (*all sums are equal*)
+5. define text color for each value in `list[list[int]]` based on whether it is part of a valid row/column/diagonal or an invalid row/column/diagonal
+    - for more information on what each text color means, see [Methods](https://github.com/am-cid/is-magic-square/wiki/Magic-Square#methods)
+
 ## Attributes
 - **is_magic_square** -> *bool*
     - True if the magic square is valid, False otherwise.
