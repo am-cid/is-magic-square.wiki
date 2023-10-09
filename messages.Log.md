@@ -1,4 +1,3 @@
-# messages.Log
 This class provides methods to format log message headers with different severity levels and apply ANSI escape codes for colorization.
 
 Log message headers can be `[INFO]`, `[WARN]`, or `[FATAL]`, each with its associated color.
