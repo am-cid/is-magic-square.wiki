@@ -39,6 +39,6 @@ This class allows you to read and process magic squares from a text file, check 
     - must be over 50% of the total number of sums for it to be considered **sum of the majority**
     - if below 50%, the user will be notified by a **log message** and will just take the **most occuring sum** regardless of percentage
 
-## Notes:
+## Notes
 - This class uses ANSI escape codes to add color to elements based on their properties within the magic square.
 
