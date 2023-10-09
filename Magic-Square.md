@@ -37,6 +37,7 @@ This class allows you to read and process magic squares from a text file, check 
     - **yellow** = value is part of any combination of **2 invalid** column, row, or diagonal
     - **red** = value is part of all **3 invalid** column, row, and diagonal
     - these can help the user determine which value/s can be changed for the magic square to be valid
+    - assigning colors to a value is handled by the private function Magic_Square._define_text_color()
 
 **Definition of Terms**
 - ***valid*** *(for row/columns/diagonals)*
