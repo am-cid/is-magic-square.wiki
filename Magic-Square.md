@@ -1,4 +1,3 @@
-# Magic_Square
 This class allows you to read and process magic squares from a text file, check if they are valid magic squares, and print them with color-coded elements.
 
 ## Process
