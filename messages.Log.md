@@ -4,17 +4,17 @@ Log message headers can be `[INFO]`, `[WARN]`, or `[FATAL]`, each with its assoc
 
 ## Methods
 - **info()**
-    - returns string `[INFO]`
+    - prints out to console like the normal print() but with `[INFO]` prepended
     - text color: white
-    - should be used to follow informational log messages
+    - should be used as informational log messages
 - **warn()**
-    - returns string `[WARN]`
+    - prints out to console like the normal print() but with `[WARN]` prepended
     - text color: yellow
-    - should be used to follow warning log messages to alert users/developers about potential issues.
+    - should be used as warning log messages to alert users/developers about potential issues.
 - **fatal()**
-    - returns string `[FATAL]`
+    - prints out to console like the normal print() but with `[FATAL]` prepended
     - text color: red
-    - should be used to follow critical log message indicating severe issues that may prevent the program from functioning correctly.
+    - should be used as critical log message indicating severe issues that may prevent the program from functioning correctly.
     - up to the developer whether to exit after `[FATAL]` logs or not
 
 ## Note:
